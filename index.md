@@ -1,5 +1,3 @@
-# Pavel Kurochkin
-
 [GitHub](https://github.com/curlinkw) · [Telegram: @curlinkw](https://t.me/curlinkw)
 
 ---
@@ -39,7 +37,7 @@ Containerized and operated for reproducibility and low operational overhead.
 
 ---
 
-## Yandex — Вертикаль товарного поиска — October 2025 – February 2026
+## Yandex — Product Search — October 2025 – February 2026
 
 Trained and integrated LLM models to construct the filters-section for an entity on the market from raw HTML-extracted data aggregated from many sources. Worked within Yandex infrastructure (**Nirvana**, etc.), owning model training and raw-data processing.
    -    **Raw-data processing:** Built preprocessing and filtering pipelines for noisy, heterogeneous HTML-extracted data from many sources; normalized, cleaned, deduplicated, and validated records into reliable training inputs.
