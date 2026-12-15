@@ -71,7 +71,7 @@ Worked on accelerating voice-to-text models at the C/CUDA level, contributing to
 
 ---
 
-## Diploma Research — ABBYY · Moscow · September 2023 – March 2024
+## Diploma Research — ABBYY — September 2023 – March 2024
 
 Trained handwritten-text recognition models (ResNet family) in **PyTorch** and **PyTorch Lightning**, owning the training and augmentation work on synthetic and human-annotated datasets supplied by the company.
 
