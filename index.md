@@ -40,6 +40,9 @@ Containerized and operated for reproducibility and low operational overhead.
 ## Yandex — Product Search — October 2025 – February 2026
 
 Trained and integrated LLM models to construct the filters-section for an entity on the market from raw HTML-extracted data aggregated from many sources. Worked within Yandex infrastructure (**Nirvana**, etc.), owning model training and raw-data processing.
+
+Product search is the filters you see when searching in the products vertical. The model extracted filters from the sites of various sources and marketplaces (Ozon, Market, and other platforms). Example search: [refrigerator — products vertical](https://ya.ru/search?text=%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA&products_mode=1&lr=10849).
+
    -    **Raw-data processing:** Built preprocessing and filtering pipelines for noisy, heterogeneous HTML-extracted data from many sources; normalized, cleaned, deduplicated, and validated records into reliable training inputs.
    -    **Human data annotation leadership:** Led human data annotation: formulated annotation tasks, coordinated with teams and annotators, and evaluated annotation results. The annotated data was used for model training.
    -    **LLM annotation pipeline:** Developed a pipeline for annotating and evaluating data using larger LLMs; the resulting annotations were used in model training.
@@ -65,4 +68,3 @@ Worked on accelerating voice-to-text models at the C/CUDA level, contributing to
    -    **Model profiling:** Profiled **Whisper** and **Conformer** workloads to identify performance bottlenecks and guide optimization work.
    -    **Optimization experiments:** Ran targeted experiments to evaluate and improve inference performance for voice-to-text models.
    -    **Stack:** **C**, **CUDA**, **FasterTransformer** fork, **Whisper**, **Conformer**.
-
