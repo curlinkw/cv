@@ -68,3 +68,13 @@ Worked on accelerating voice-to-text models at the C/CUDA level, contributing to
    -    **Model profiling:** Profiled **Whisper** and **Conformer** workloads to identify performance bottlenecks and guide optimization work.
    -    **Optimization experiments:** Ran targeted experiments to evaluate and improve inference performance for voice-to-text models.
    -    **Stack:** **C**, **CUDA**, **FasterTransformer** fork, **Whisper**, **Conformer**.
+
+---
+
+## Diploma Research — ABBYY · Moscow · September 2023 – March 2024
+
+Trained handwritten-text recognition models (ResNet family) in **PyTorch** and **PyTorch Lightning**, owning the training and augmentation work on synthetic and human-annotated datasets supplied by the company.
+
+   -    **Data augmentation & training:** Designed and ran systematic data-augmentation experiments to improve recognition robustness; managed the training pipeline and evaluation loop in **PyTorch Lightning**.
+   -    **Experiment iteration:** Iterated on architecture and augmentation choices against a fixed validation protocol, keeping experiments reproducible.
+   -    **Outcome:** Boosted recognition quality and *significantly* improved training stability.
